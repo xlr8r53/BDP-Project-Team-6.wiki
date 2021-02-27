@@ -12,10 +12,10 @@
 
 International Student Data Analysis using Twitter API 
 Team Members :- 
-Tanvi Jain
-Saikumar Reddy Papagari
-Amarnadha Reddy Ankireddypalli
-Thotakura Naga Mounika
+ * Tanvi Jain
+ * Saikumar Reddy Papagari
+ * Amarnadha Reddy Ankireddypalli
+ * Thotakura Naga Mounika
 
 
 **2. Goals and Objectives:**
