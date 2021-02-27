@@ -38,17 +38,17 @@ The main features of this project is the twitter data extraction through twitter
 
 
 **3. Increment 1 storytelling:**
-Who are the people or communities in need of help?
+* Who are the people or communities in need of help?
 The international students who are studying in the United States Of America.(or overseas)
-What problem happened to them?
+* What problem happened to them?
 The problem mainly affected them in terms of finance, job hunting, allowance to work with any company at any time or lack of getting accepted by any company due to limited work authorization and stress because of lack of stability in life. 
-When did the problem take place?
+* When did the problem take place?
 There is no specific time/place of problem, it is the general situational challenges  that international students come across.
-Where means two things: 
+* Where means two things: 
 These challenges can be faced by international students in a foriegn land, where they are a part of the immigrant community and do not have access to the perks that the citizens of that country get, which makes life a bit harder for even the very basic requirements of living. 
-Why means the possible causes and/origin of the problem.
+* Why means the possible causes and/origin of the problem.
 Due to a set of immigration rules and less availability of jobs/ work authorization in desired fields.
-How: If you would like, you can add a dimension of how. How did it happen? Sometimes, the answer to how can be covered by what, when and where.
+* How: If you would like, you can add a dimension of how. How did it happen? Sometimes, the answer to how can be covered by what, when and where.
 There isn’t a certain time that the chances of happenings like these because these kind of incidents are seen and experienced by many international students over the period of time. 
 
 **4. Contribution of Work**
@@ -59,7 +59,7 @@ Saikumar Reddy Papagari & Amarnadha Reddy Ankireddypalli
 Exploring the data and BDP tools on how to process the extracted data and filter it using Spark/hadoop or other BDP frameworks to infer highlights and crucial information about the subject. 
 
 **5. References**
-https://towardsdatascience.com/how-to-build-a-real-time-twitter-analysis-using-big-data-tools-dd2240946e64
-https://medium.com/@jaimezornoza/downloading-data-from-twitter-using-the-streaming-api-3ac6766ba96c
+[https://github.com/xlr8r53/BDP-Project-Team-6](https://github.com/xlr8r53/BDP-Project-Team-6)
+[https://medium.com/@jaimezornoza/downloading-data-from-twitter-using-the-streaming-api-3ac6766ba96c]
 
 
