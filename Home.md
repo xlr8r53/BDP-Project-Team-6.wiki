@@ -59,7 +59,7 @@ Saikumar Reddy Papagari & Amarnadha Reddy Ankireddypalli
 Exploring the data and BDP tools on how to process the extracted data and filter it using Spark/hadoop or other BDP frameworks to infer highlights and crucial information about the subject. 
 
 **5. References**
-[https://github.com/xlr8r53/BDP-Project-Team-6](https://github.com/xlr8r53/BDP-Project-Team-6)
-[https://medium.com/@jaimezornoza/downloading-data-from-twitter-using-the-streaming-api-3ac6766ba96c]
+* [https://medium.com/@jaimezornoza/downloading-data-from-twitter-using-the-streaming-api-3ac6766ba96c]
+* [https://towardsdatascience.com/how-to-build-a-real-time-t witter-analysis-using-big-data-tools-dd2240946e64](https://towardsdatascience.com/how-to-build-a-real-time-t witter-analysis-using-big-data-tools-dd2240946e64)
 
 
