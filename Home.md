@@ -20,21 +20,24 @@ Team Members :-
 
 **2. Goals and Objectives:**
 Motivation
+
         The members of this team belong to the international student community and we came to the US to get a higher degree. There are many instances/scenarios where we are expected to follow those norms which the general US citizens are not expected to follow eventually because we belong to the immigrant group. This gave us the foundation for this project and we decided to showcase the essential data like percent of students coming to the United States for education, average amount of money spent on education, probability of getting a work VISA, the majors that mostly students like to get enrolled into and study from the US. 
 Also we wanted to address the problems/privileges that an international student comes across due to the immigrant rules and what impact it has on a student who belongs from a foriegn land. 
 This study has never been taken up before especially in the form of a project and we only have blurred vision about the percentages and figures and these above listed queries, so we wanted to take up the challenge and showcase these crucial discussions by the help of Twitter API and big data programming and visualization tools.   
 
 **Significance**
+
 There are currently over 1 million international students from more than 220 countries, coming to the US annually. This project will have a significant impact on the prospective future students and will help them in making the right choice by giving a clearer vision of the essential discussions. The project analyses the major challenges that the international students are currently facing like cultural shocks, financial crises  and lack of job opportunities due the work visa requirements and immigration rules. 
 
 **Objectives**
+
 The objective of this project is to get an analysis of the student data to provide a clearer view of the challenges that international students face. 
 The analysis of the data is done by extracting the datasets from the Twitter streaming API and the datasets are executed using Hadoop/Spark and at the end data is visualized using Tableau 
 Features	
 The main features of this project is the twitter data extraction through twitter streaming API, and using NLP/NLTK for sentiment analysis on the extracted data. We will also use visualization tools like Tableau or python integrated libraries for revealing the essential details.
 
 
-**3. Increment 1 storytelling: **
+**3. Increment 1 storytelling:**
 Who are the people or communities in need of help?
 The international students who are studying in the United States Of America.(or overseas)
 What problem happened to them?
