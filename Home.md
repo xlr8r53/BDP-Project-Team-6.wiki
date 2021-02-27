@@ -1,12 +1,15 @@
 # Welcome to the BDP-Project-Team-6 wiki!
 
 **CSEE 5590/490: Big Data Programming**
-**Instructor -  Zeenat Tariq **
+
+**Instructor -  Zeenat Tariq**
+
 **Team Number :- 6**
 
 ## Project Proposal (Increment 1)
 
 **Project Title and Team Members:**
+
 International Student Data Analysis using Twitter API 
 Team Members :- 
 Tanvi Jain
