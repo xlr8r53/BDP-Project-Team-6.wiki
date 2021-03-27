@@ -118,10 +118,16 @@ get data related to 3 different scenarios as follows :-
 3. Jobs for international students during covid (H1B
 sponsorship) (#H1B, #h1bjobs)
 
+![image](https://user-images.githubusercontent.com/78001524/112710654-e9919880-8e90-11eb-914c-ec18aa2f6219.png)
+
+
 From the extraction we have the information about the
 tweet itself like this :-
 
 The information about the user as well -
+
+![image](https://user-images.githubusercontent.com/78001524/112710662-f0b8a680-8e90-11eb-8ab7-d9618b782c75.png)
+
 
 It has all the different fields, which we will filter and use
 later using big data tools to perform queries and
@@ -130,7 +136,13 @@ visualization.
 These are some of the features and the description of those
 features :-
 
+![image](https://user-images.githubusercontent.com/78001524/112710666-f910e180-8e90-11eb-9dcb-ecbaabeb0f11.png)
+
+
 •Detail design of Features with Project Workflow
+
+![image](https://user-images.githubusercontent.com/78001524/112710672-0201b300-8e91-11eb-9f5c-4f5cf6ddae19.png)
+
 
 •Analysis (Details about data)
 
@@ -149,21 +161,41 @@ visualize them in Tableau.
 
 **Data extraction :-**
 
+![image](https://user-images.githubusercontent.com/78001524/112710677-0928c100-8e91-11eb-8ced-9124ad4f9dcc.png)
+
+![image](https://user-images.githubusercontent.com/78001524/112710680-12b22900-8e91-11eb-906f-92c800635730.png)
+
+
 **Preprocessing of the data**
 
 Solr:
 1. Creation/generation of instance & Collection:
 
+![image](https://user-images.githubusercontent.com/78001524/112710684-1b0a6400-8e91-11eb-9aa8-3594fd26250a.png)
+
+
 2. Edit the schema.xml created with the instance generation inside the configuration folder to change
 the attributes based on the dataset given:
+
+![image](https://user-images.githubusercontent.com/78001524/112710693-21004500-8e91-11eb-9957-7a65eed380ca.png)
+
 
 3. Open the solr browser in the web browser and select the create collection on the left side
 dropdown.
 
+![image](https://user-images.githubusercontent.com/78001524/112710699-252c6280-8e91-11eb-8560-5eba43aa0048.png)
+
+
 4. Set "Tweet Id" as the primary key.
+
+![image](https://user-images.githubusercontent.com/78001524/112710700-29f11680-8e91-11eb-9c6f-0ff30ce95152.png)
+
 
 5. Select the document type to csv. Then copy paste all the data inside the dataset into the
 documents field and submit the document.
+
+![image](https://user-images.githubusercontent.com/78001524/112710702-2e1d3400-8e91-11eb-9310-849805c069e9.png)
+
 
 HIVE:
 
@@ -171,8 +203,14 @@ HIVE:
 Created the database and database table in hive and
 loaded the data into hive table for AbolishICE dataset:
 
+![image](https://user-images.githubusercontent.com/78001524/112710706-3e351380-8e91-11eb-9261-1f8fb60bce93.png)
+
+
 Created the database and database table in hive and
 loaded the data into hive table for F1visa dataset:
+
+![image](https://user-images.githubusercontent.com/78001524/112710712-4c832f80-8e91-11eb-88db-a29aeaaa0bcf.png)
+
 
 Visualized the output:
 
@@ -181,21 +219,41 @@ loaded the data into hive table for h1b dataset:
 
 Visualized the output:
 
+![image](https://user-images.githubusercontent.com/78001524/112710715-5147e380-8e91-11eb-82c0-d4f7cf9d41ca.png)
+
+
 Created the database and database table in hive and
 loaded the data into hive table for intlstudents dataset:
 
 Visualized the output:
 
+![image](https://user-images.githubusercontent.com/78001524/112710744-82281880-8e91-11eb-8c7c-0729a85cde32.png)
+
+
 Created the database and database table in hive and
 loaded the data into hive table for study in USA dataset:
 Visualized the output:
 
+![image](https://user-images.githubusercontent.com/78001524/112710769-90763480-8e91-11eb-8fff-39eafa03734c.png)
+
+
 Imported file into hdfs
+
+![image](https://user-images.githubusercontent.com/78001524/112710772-95d37f00-8e91-11eb-9e02-04a10979f32e.png)
+
 
 Created the database and database table in hive and
 loaded the data into hive table for General dataset:
 
+![image](https://user-images.githubusercontent.com/78001524/112710774-99ff9c80-8e91-11eb-900b-9331886fc03c.png)
+
+![image](https://user-images.githubusercontent.com/78001524/112710780-9e2bba00-8e91-11eb-9ca7-1e290e68198b.png)
+
+
 **Visualized the Output:**
+
+![image](https://user-images.githubusercontent.com/78001524/112710782-a2f06e00-8e91-11eb-8d4b-9f72e1bb9e23.png)
+
 
 Loading the studentdata into the hadoop
 
@@ -203,27 +261,58 @@ Loading the studentdata into the hadoop
 a directory with name “StudentData” and moved the
 imported files into the directory
 
+![image](https://user-images.githubusercontent.com/78001524/112710785-a97ee580-8e91-11eb-8063-98380dd81a99.png)
+
+
 2. The output data which is loaded into Hue for
 tweetsdata_Newgraduates.txt
 
+![image](https://user-images.githubusercontent.com/78001524/112710787-aedc3000-8e91-11eb-9333-640408591a12.png)
+
+
 3. Similarly, for the tweetsdata.txt
+
+![image](https://user-images.githubusercontent.com/78001524/112710793-b3a0e400-8e91-11eb-9c51-cb1b54dad66b.png)
+
 
 4. The output for file study.txt is as follows:
 Working with Spark using Scala:
 
+![image](https://user-images.githubusercontent.com/78001524/112710797-b8fe2e80-8e91-11eb-94d0-e2e6face9f8a.png)
+
+
 The number of Tweets from various countries (Query)
+
+![image](https://user-images.githubusercontent.com/78001524/112710801-c3202d00-8e91-11eb-8190-785bd97ad521.png)
+
+
 To retrieve the various languages in which tweets about
 web series are created.
 
 The number of tweets about the web series in various
 languages was tallied.
 
+![image](https://user-images.githubusercontent.com/78001524/112710805-ce735880-8e91-11eb-8952-b8a56e71968c.png)
+
+
 **• Preliminary Results (Visualization of**
 **Results)**
+
 a.
+
+![image](https://user-images.githubusercontent.com/78001524/112710809-d59a6680-8e91-11eb-90b9-afc03491517f.png)
+
 b.
+
+![image](https://user-images.githubusercontent.com/78001524/112710812-daf7b100-8e91-11eb-91d6-e5406917359b.png)
+
 c.
+
+![image](https://user-images.githubusercontent.com/78001524/112710817-de8b3800-8e91-11eb-8965-82404593cf21.png)
+
 d. Creating word cloud using pySpark
+
+![image](https://user-images.githubusercontent.com/78001524/112710822-e21ebf00-8e91-11eb-85f2-9b052fe275fc.png)
 
 
 **•Project Management**
@@ -386,10 +475,10 @@ witter
 7. https://www.toptal.com/spark/introduction-to-apache-spar
 k
 
-8.https://hadoop.apache.org/
+8. https://hadoop.apache.org/
 
-9.https://www.infoworld.com/article/3236869/what-is-apache-s
+9. https://www.infoworld.com/article/3236869/what-is-apache-s
 park-the-big-data-platform-that-crushed-hadoop.html
 
-10.https://towardsdatascience.com/extracting-data-from-twitte
+10. https://towardsdatascience.com/extracting-data-from-twitte
 r-using-python-5ab67bff553a
