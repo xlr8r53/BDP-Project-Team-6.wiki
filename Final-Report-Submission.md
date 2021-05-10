@@ -149,7 +149,7 @@ Fig: Scatter plot hovering the k-means and PCA clustered data
 
 **9. Fetching users with a greater number of mentions in their tweets on student data.**
 
-**10. Fetching users having account names with a greater number of tweets on web series.**
+**10. Fetching users having account names with a greater number of tweets on student data.**
 
 **11. Fetching users with a greater number of retweets for their tweets on student data.**
 
@@ -195,9 +195,9 @@ Considered python programming because it is much quicker than Scala data-frames 
 
 **12. Checking the number of verified and unverified accounts tweeted about the international student cause.**
 
-**13. From this visualization it shows that there were more tweets in the year 2020 specifically as compared to other years since international students were in the talk in this year due to the corona pandemic, when ICE decided to change the immigration rules and h1b sponsorship was affected due to lack of jobs and recession. **
+**13. From this visualization it shows that there were more tweets in the year 2020 specifically as compared to other years since international students were in the talk in this year due to the corona pandemic, when ICE decided to change the immigration rules and h1b sponsorship was affected due to lack of jobs and recession.**
 
-**14. Here are the countries that tweeted most and the least regarding international student scenario in United States specifically. **
+**14. Here are the countries that tweeted most and the least regarding international student scenario in United States specifically.**
 
 **Pyspark, Spark SQL, NLP and SQL queries for both users and tweets:**
  
@@ -211,7 +211,7 @@ Changing the Spark SQL Dataframe Column type from one data type to another data 
 
 The total number of verified users who participated in tweeting for the international students, their followers, the people they are following and the favorites. 
 
-**Tweets Data **
+**Tweets Data**
 
 Sentiment Analysis Trend with time for the year 2020:- 
 
@@ -288,7 +288,7 @@ Done the data extraction using Twitter API for different hashtags and implemente
 
 ## PROJECT MANAGEMENT:
 
-**Description: **
+**Description:**
 
 All the tasks that were lined up for the final project have been completed successfully in a timely fashion. We were able to implement different big data tools to analyse the data about international students and how they were impacted by the COVID situation and crisis. 
 
@@ -296,7 +296,7 @@ All the tasks that were lined up for the final project have been completed succe
 
 We have completed the extraction of dataset from twitter using twitter API, completed the tweets preprocessing part, sentiment analysis of those tweets. The data which was extracted was converted from csv to json format. We have also worked on Hive, Scala and pySpark to perform different analyzing techniques. Loaded dataset into solr to analyze various aspects from the data. Visualized the results using Tableau and Seaborn.
 
-**Responsibility (Task, Person): **
+**Responsibility (Task, Person):**
 
 * Twitter data streaming (Tanvi, Mounika)
 * Data processing (Tanvi, Amar)
@@ -312,7 +312,7 @@ We have completed the extraction of dataset from twitter using twitter API, comp
 * TSNE clustering & Visualization in Tableau (Tanvi)
 * Sentiment analysis and trend analysis in pyspark(Tanvi)
 
-### Contributions (members/percentage):
+**Contributions (members/percentage):**
 
 * Tanvi Jain (25%)
 * Amarnadha Reddy Ankireddypalli (25%)
@@ -371,19 +371,30 @@ Jobs for international students during covid (H1B sponsorship) (#H1B, #h1bjobs)
 Students from other countries studying in the United States of America or Overseas
 
 The preprocessed data can be fitted to any of the ML and Deep Learning models. The text is used for finding dominant topic through topic modeling and sentiment analysis. All the other features of the data about tweet and users are used to visualize the important stats using pyspark. 
+
 The extracted data can be used to find the accuracy and runtime performance of best fitting ML model. 
+
 It was part of the Big Data Programming course offered in University of Missouri-Kansas City
+
 Most of the unsupervised learning models work best for our extracted data.
+
 The data scientist may use data in the way that the research requires or based on the tool. Nothing in this method is static; new data or data sources may be introduced as required for further review.
+
 
 ### CHAPTER 4 (Users)
 
 International students  
+
 The visualisation shows the analysis of twitter data on international students through which we analysed various challenges faced by them due to covid.
+
 This project can be used to understand the present crisis due to covid such as travel ban, student’s in-take, and visa issues. 
+
 This project is visualised using Seaborn and Tableau and can be deployed in Docker as well.
+
 The visualised data can be used to comprehend the travel bans, college admissions, and visa issues due to covid crisis.
+
 The international students can utilize this project work to plan their overseas study in a better way  considering all the challenges that may face by them oncourse of their overseas journey.
+
 
 ### CHAPTER 5 (Society)
 
@@ -407,9 +418,9 @@ Specially for the part or the community which has a big part or percentage in th
 * https://towardsdatascience.com/try-texthero-the-absolute-simplest-way-to-clean-and-analyze-text-in-pandas-6db86ed14272
 
 * https://docs.cloudera.com/documentation/enterprise/6/6.3/topics/cm_mc_solr_service.html                  
-*  
+
 * https://spark.apache.org/sql/
-*  
+ 
 * https://www.tutorialspoint.com/spark_sql/spark_sql_dataframes.html
 
 * https://docs.cloudera.com/runtime/7.2.7/search-managing/topics/search-updating-the-schema-in-a-solr-collection.html
